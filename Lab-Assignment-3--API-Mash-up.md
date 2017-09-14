@@ -8,3 +8,10 @@ _________________________________
 
 Screenshots/Flow
 
+Initially login page appears with the conventional Login and the APls provide Login Functionality with the gmail and facebook accounts.
+
+![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-3/Documentation/login.PNG)
+
+Once logged in with any of the above APIs, user can search videos using particular key word.
+
+
