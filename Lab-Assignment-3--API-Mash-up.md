@@ -14,7 +14,7 @@ Initially login page appears with the conventional Login and the APls provide Lo
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-3/Documentation/gmail%20login.PNG)
 
-![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-3/Documentation/login.PNG)
+![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-3/Documentation/facebook%20login.PNG)
 
 Once logged in with any of the above APIs, user can search videos using particular key word.
 
