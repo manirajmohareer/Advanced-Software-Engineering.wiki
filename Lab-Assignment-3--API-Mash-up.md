@@ -22,6 +22,8 @@ Once logged in with any of the above APIs, user can search videos using particul
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-3/Documentation/translate%20languages.png)
 
+![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-3/Documentation/after%20translate.png)
+
 
 
 
