@@ -1,0 +1,1 @@
+Navigate through the pages to find lab assignments
