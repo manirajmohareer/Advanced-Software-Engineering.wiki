@@ -30,6 +30,9 @@ Sample English-Hindi Translation
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-3/Documentation/after%20translate.png)
 
+Key Challenges:
+The response of the Youtube API request is the JSON response. This response is not structured when we use different key words. For some keywords like "prank" and "funny cats" ,it was easy to get the video Ids and embedd to the page. For some JSON responses need to use the regular expression to identify the id pattern.
+
 
 
 
