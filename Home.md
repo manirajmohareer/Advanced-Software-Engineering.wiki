@@ -5,4 +5,4 @@ ________________________________________________________________________________
 
 **2. API MASHUP**
 
-**2. Android Application using APIs**
+**2. ANDROID APPLICATION USING APIs**
