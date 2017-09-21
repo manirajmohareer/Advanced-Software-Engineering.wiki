@@ -2,9 +2,9 @@
 __________________________________________________________________________________________________________________________
 
 1.Gmail Login using Firebase
-____________________________________________________________________________________________________________________________
+_________________________________________________________________________________________________________________________
 2.Text to Speech
-____________________________________________________________________________________________________________________________
+________________________________________________________________________________________________________________________
 Launcher Activity
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-4/Documentation/login.PNG)
@@ -12,6 +12,10 @@ Launcher Activity
 From Launcher Activity User can log in into the Application either by signing up or Google credentials.
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-4/Documentation/register.PNG)
+
+Firebase is added to our Android App. App Id and Firebase key are used for authentication
+
+![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-4/Documentation/firebase.PNG)
 
 
 
