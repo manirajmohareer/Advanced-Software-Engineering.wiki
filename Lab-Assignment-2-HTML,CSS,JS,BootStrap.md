@@ -1,6 +1,6 @@
 ### Objective
 ___________________________________________
-Tried to create Android app for lab assignment submission.
+Tried to Web application for lab assignment submission.
 ___________________________________________
 ### Flow of the Project
 ___________________________________________
