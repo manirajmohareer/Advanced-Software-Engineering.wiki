@@ -5,4 +5,6 @@ ________________________________________________________________________________
 
 **2. API MASHUP**
 
-**2. ANDROID APPLICATION USING APIs**
+**3. ANDROID APPLICATION USING APIs**
+
+**4. ANDROID APPLICATION + CLARIFAI API MASHUP**
