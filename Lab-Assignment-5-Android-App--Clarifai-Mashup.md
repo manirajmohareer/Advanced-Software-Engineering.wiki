@@ -10,4 +10,4 @@
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-5/Documentation/4.PNG)
 
-![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-5/Documentation/6.PNG)
+![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-5/Documentation/6.png)
