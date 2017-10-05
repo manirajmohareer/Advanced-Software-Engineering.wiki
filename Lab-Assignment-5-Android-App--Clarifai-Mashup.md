@@ -23,3 +23,6 @@ The Clarifai API asks for selection from the app.
 Once the image is updated, the Clarifai API reads the image and detects the image. 
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-5/Documentation/6.png)
+
+Key Challenge:
+The output of the Clarifai API is stored in the ViewBag, when tried to take this output as an input to shopping API,unable to feed it to the Shopping API as it takes the text from the user but it is difficult to extract only particular text from the viewbag 
