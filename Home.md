@@ -9,4 +9,4 @@ ________________________________________________________________________________
 
 **4. ANDROID APPLICATION + CLARIFAI API MASHUP**
 
-**5. First Ionic Application **
+**5. FIRST IONIC APPLICATION **
