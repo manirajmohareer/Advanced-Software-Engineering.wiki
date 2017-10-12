@@ -1,6 +1,8 @@
 ### Used API
 -----------------------------------------------------------------------------------------------------------------
 ### Maps
+
+### Angular Spotify - Get Playlist
 -----------------------------------------------------------------------------------------------------------------
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-6/Documentation/8.JPG)
@@ -16,6 +18,8 @@
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-6/Documentation/2.jpeg)
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-6/Documentation/6.png)
+
+![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-6/Documentation/7.png)
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-6/Documentation/3.jpeg)
 
