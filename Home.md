@@ -10,3 +10,5 @@ ________________________________________________________________________________
 **4. ANDROID APPLICATION + CLARIFAI API MASHUP**
 
 **5. FIRST IONIC APPLICATION**
+
+**6. CORDOVA PLUG IN DEMO **
