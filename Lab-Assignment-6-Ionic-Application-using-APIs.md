@@ -15,12 +15,12 @@ Maps API takes the destination and gives the directions.
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-6/Documentation/7.JPG)
 
-Spotify is an open source music player. The angular-spotify pluginis used to call the API. It is a third party API.
- 
-
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-6/Documentation/1.jpeg)
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-6/Documentation/2.jpeg)
+
+Spotify is an open source music player. The angular-spotify pluginis used to call the API. It is a third party API.
+
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-6/Documentation/6.png)
 
