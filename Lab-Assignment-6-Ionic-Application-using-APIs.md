@@ -4,7 +4,7 @@
 
 ### Angular Spotify - Get Playlist
 -----------------------------------------------------------------------------------------------------------------
-
+Ionic app opens with two buttons each navigating to corresponding APIs
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-6/Documentation/8.JPG)
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-6/Documentation/6.JPG)
