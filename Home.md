@@ -11,4 +11,4 @@ ________________________________________________________________________________
 
 **5. FIRST IONIC APPLICATION**
 
-**6. CORDOVA PLUG IN DEMO **
+**6. CORDOVA PLUG IN DEMO**
