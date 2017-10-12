@@ -15,7 +15,7 @@
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-6/Documentation/2.jpeg)
 
-![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-6/Documentation/6.png)
+![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-6/Documentation/6.png =24 * 48)
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-6/Documentation/3.jpeg)
 
