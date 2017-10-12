@@ -21,7 +21,8 @@ Maps API takes the destination and gives the directions.
 
 Spotify is an open source music player. The angular-spotify plug-in is used to call the API. It is a third party API.
 
-Project name : Lab Assign
+Project name : Lab Assignment 6
+
 Client ID : 086b1645b07745c587d613ceb2654261
 Client Secret : 95f4cce505d14a14907d1cf3406e3991
 
