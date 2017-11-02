@@ -1,10 +1,10 @@
 
 CRUD operations using Mongo DB
 
-Technologies used
-Local Mongo DB
-Monk for establishing connection
-Node Express App
+Technologies used are
+Local Mongo DB,
+Monk for establishing connection,
+Node Express App and 
 Yelp API for fetching business data
 
 
