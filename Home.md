@@ -12,3 +12,7 @@ ________________________________________________________________________________
 **5. FIRST IONIC APPLICATION**
 
 **6. CORDOVA PLUG IN DEMO**
+
+**7. NODE EXPRESS APP**
+
+**8 MONGO DB CRUD OPERATIONS
