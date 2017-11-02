@@ -1,3 +1,17 @@
+
+CRUD operations using Mongo DB
+
+Technologies used
+Local Mongo DB
+Monk for establishing connection
+Node Express App
+Yelp API for fetching business data
+
+
+
+
+
+
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-9/Documentation/Home.JPG)
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-9/Documentation/yelp.JPG)
