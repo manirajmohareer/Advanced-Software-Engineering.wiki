@@ -7,10 +7,8 @@ Monk for establishing connection,
 Node Express App and 
 Yelp API for fetching business data
 
-
-
-
-
+MongoDB provides rich semantics for reading and manipulating data. CRUD stands for create, read, update, and delete. These terms are the foundation for all interactions with the database.
+Mongo
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-9/Documentation/Home.JPG)
 
