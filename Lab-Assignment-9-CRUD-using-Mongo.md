@@ -17,16 +17,22 @@ A tiny layer that provides simple yet substantial usability improvements for Mon
 
 ## Node Express App
 
-## Yelp Fusion
-
-
-
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-9/Documentation/Home.JPG)
 
+# YELP Fusion
+
+YELP Provides different APIs like Search API, Business API, Business Match API,Auto Complete API , Phone Search API, Event lookup API and Event Search API
+
+For the assignment search API is used. Inorder to fetch the json data of restaurants in the given city, Client ID and Client secret are generated.
+
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-9/Documentation/yelp.JPG)
 
+The Client ID and Client Secret are passed to the Postman through the OAuth 2.0's body to get the Access Token. 
+
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-9/Documentation/access%20token.JPG)
+
+When we search for key word kansas, the json data is fetched and inserted into the local Mongo DB.
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-9/Documentation/json%20data.JPG)
 
