@@ -40,8 +40,12 @@ In the MongoDB folder in the local machine ,following log files are generated fo
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-9/Documentation/logs%20and%20local%20storage.JPG)
 
-Once the restaurants are added to the rest data , user can view his interests, delete them if he wants.
+Once the restaurants are added to the rest data , user can view his interests, delete them if he wants. The interests page before deletion is as follows
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-9/Documentation/crud.JPG)
 
+After Deletion
+
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-9/Documentation/crud%20after%20deletion.jpg)
+
+## Key Challenge: The method of using the client ID and Client Secret in the Yelp API has been deprecated and the generation of Access token was key challenge.
