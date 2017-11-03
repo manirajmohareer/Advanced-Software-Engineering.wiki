@@ -32,10 +32,14 @@ The Client ID and Client Secret are passed to the Postman through the OAuth 2.0'
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-9/Documentation/access%20token.JPG)
 
-When we search for key word kansas, the json data is fetched and inserted into the local Mongo DB.
+When we search for key word kansas, the json data is fetched, from the data only selected restaurants are added to interested restaurants lists. A document in the Mongo DB is created as a collection by name restdata. The values are inserted into the collection.
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-9/Documentation/json%20data.JPG)
 
+In the MOngoDB folder in the
+
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-9/Documentation/logs%20and%20local%20storage.JPG)
+
+![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-9/Documentation/crud.JPG)
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-9/Documentation/crud%20after%20deletion.jpg)
