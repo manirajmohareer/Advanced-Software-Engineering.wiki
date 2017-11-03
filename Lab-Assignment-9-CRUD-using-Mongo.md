@@ -48,4 +48,4 @@ After Deletion
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-9/Documentation/crud%20after%20deletion.jpg)
 
-## Key Challenge: The method of using the client ID and Client Secret in the Yelp API has been deprecated and the generation of Access token was key challenge.
+## Key Challenge: The method of using the client ID and Client Secret in the Yelp API has been deprecated and the generation of Access token was key challenge. The views are generated using the JADE which is similar to HTML5 but it uses indentation similar to python unlike other mark up languages.
