@@ -36,9 +36,11 @@ When we search for key word kansas, the json data is fetched, from the data only
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-9/Documentation/json%20data.JPG)
 
-In the MOngoDB folder in the
+In the MongoDB folder in the local machine ,following log files are generated for every insertion into the collection.
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-9/Documentation/logs%20and%20local%20storage.JPG)
+
+Once the restaurants are added to the rest data , user can view his interests, delete them if he wants.
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab-Assignment-9/Documentation/crud.JPG)
 
