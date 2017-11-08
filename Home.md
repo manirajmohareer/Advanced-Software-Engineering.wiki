@@ -16,3 +16,6 @@ ________________________________________________________________________________
 **7. NODE EXPRESS APP**
 
 **8 MONGO DB CRUD OPERATIONS**
+
+**9 Android Wear Application and Heroku Development**
+
