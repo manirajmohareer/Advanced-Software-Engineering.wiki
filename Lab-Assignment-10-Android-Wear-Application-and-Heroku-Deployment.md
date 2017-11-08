@@ -5,6 +5,13 @@ The application requires API level 25 as the minimum SDK. The TTS Class supports
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab%20Assignment-10/Documentation/Screenshot_1510098708.png)
 
+
+Hardware Found
+
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab%20Assignment-10/Documentation/Screenshot_1509760127.png)
 
+Hardware not Found
+
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab%20Assignment-10/Documentation/no%20hardware.png)
+
+
