@@ -1,7 +1,7 @@
 ### Android Wear Application - Using Google TTS
 ________________________________________________________________________________________
 
-
+The application requires API level 25 as the minimum SDK. The TTS Class supports a Boolean object, "hasHardware" where the application first checks whether the device has hardware. If the device supports it converts and gives a message otherwise it pops as hardware not supported.
 
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab%20Assignment-10/Documentation/Screenshot_1510098708.png)
 
