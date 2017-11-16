@@ -18,5 +18,15 @@ Hardware not Found
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab%20Assignment-10/Documentation/no%20hardware.png)
 
 
+### Heroku deployment
+
+![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab%20Assignment-10/Documentation/Capture0.PNG)
+
+![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab%20Assignment-10/Documentation/Capture1.PNG)
+
+![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab%20Assignment-10/Documentation/Capture2.PNG)
+
+
+
 
 
