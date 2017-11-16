@@ -8,6 +8,9 @@ The application requires API level 25 as the minimum SDK. The TTS Class supports
 Two AVDs are created which is minimum SDK 25 and other one is minimum 23(default). The device can be configured using the CONFIGURE HARDWARE PROFILE. For API above 25 , microphone can be configured so that it can support TTS object.
 
 
+![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab%20Assignment-10/Documentation/avd.JPG)
+
+
 
 Hardware Found
 
