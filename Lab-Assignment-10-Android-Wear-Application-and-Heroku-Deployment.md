@@ -27,6 +27,14 @@ Hardware not Found
 ![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab%20Assignment-10/Documentation/Capture2.PNG)
 
 
+![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab%20Assignment-10/Documentation/Capture.PNG)
+
+![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab%20Assignment-10/Documentation/Capture%205.PNG)
+
+![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab%20Assignment-10/Documentation/Capture%208.PNG)
+
+![](https://github.com/manirajmohareer/Advanced-Software-Engineering/blob/master/Lab%20Assignment-10/Documentation/Capture%206.PNG)
+
 
 
 
